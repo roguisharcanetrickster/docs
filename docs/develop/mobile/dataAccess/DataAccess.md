@@ -1,6 +1,6 @@
 ---
 parent: Mobile
-title: Mobile Framework
+title: Data Access
 description: Framework Objects and Local Data
 category: mobile
 ---

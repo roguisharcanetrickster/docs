@@ -11,7 +11,7 @@ Create [releases on GitHub](https://docs.github.com/en/free-pro-team@latest/gith
 ## Versioning
 Versions should follow: **Major . Minor . Build . Patch**
 
-![](images/mmbp.svg)
+![](../images/mmbp.svg)
 
 - Increment Major for significant/breaking changes
 - Increment Minor for changes used in a production environment
@@ -25,7 +25,7 @@ _In this context the Dev, Staging, and Production refer to Apps within AppBuilde
 - **Staging** - use the planned version for production
 - **Production** - use a Minor release
 
-![](images/servers.svg)
+![](../images/servers.svg)
 
 ### Workflow
 - At the start of a Sprint new feature branches from develop
@@ -34,7 +34,7 @@ _In this context the Dev, Staging, and Production refer to Apps within AppBuilde
    - At the end of Sprint Merge #develop to #master  (increment build number)
    - Significant changes can be added to a release branch for testing and bug fixes
 
-![](images/sprint-commits.png)
+![](../images/sprint-commits.png)
 - Bug fixes branch from master
   - Merge to #master (increment patch) and #develop
 - To patch bugs in old minor versions needed for live sites:
@@ -42,4 +42,4 @@ _In this context the Dev, Staging, and Production refer to Apps within AppBuilde
   - Create a new release on the patch branch
   - merge to #develop and #master
 
-![](images/patch-commits.png)
+![](../images/patch-commits.png)

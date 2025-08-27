@@ -1,5 +1,5 @@
 ---
-title: Mobile Framework
+title: Mobile
 category: develop
 is-category: mobile
 icon: fa-mobile

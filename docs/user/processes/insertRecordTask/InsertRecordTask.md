@@ -57,7 +57,7 @@ This allows a formula to be used to set the value. Both number and text formulas
 
 This allows you to use data saved from a Query Task. You will see a list of available parameters. Multiple values can be selected, but the first one with a value will be used. This is intended for when a process has multiple paths it could follow to get to the insert task.
 
-![](images/queryParamater.png)
+![](../images/queryParamater.png)
 
 ## Multiple Instances
 

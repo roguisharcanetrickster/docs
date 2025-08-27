@@ -1,13 +1,14 @@
 ---
 parent: Mobile
-title: Mobile Custom Page
+title: Custom Page
 description: mobile-custom and updating Data
 category: mobile
 ---
 ## Overview
 
 this is WIP, example code 
-![alt_text](mobile-custom.jpg "mobile-custom")
+
+![mobile-custom](../mobile-custom.jpg "mobile-custom")
 
 this is what is running in the other tabs:
 
